@@ -1,0 +1,146 @@
+﻿    .container{
+        display: flex;
+        align-items: center;
+    }
+
+    .container button{
+        margin: 0 auto;
+        text-align: right;
+    }
+
+    .container h1{
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .container img{
+        margin: 0 auto;
+        text-align: left;
+    }
+
+    .container button{
+        background-color: #333333;
+        border: none;
+        color: #ff6a00;
+        padding: 10px 24px;
+        font-family: Aharoni;
+        text-align: center;
+        text-decoration: none;
+        display: inline-block;
+        font-size: 16px;
+        cursor: pointer;
+        border-radius: 6px;
+    }
+
+    /*The lines above are all used for the navigation bar for the different pages on the website.*/
+
+    body{
+        font-family: Aharoni;
+        color:#8477f5;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        background-color: rgb(255, 248, 225);
+    }
+    
+    /*The body provides the presentation of most of the website, such as the background.*/
+
+    .map{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /*The map code allows it to be centered on the "about" page.*/
+
+    h1{
+        margin:10px;
+        text-align: center;
+        color:#ff6a00;
+    }
+
+    /*This section above ensures each title is centered and orange.*/
+
+    .list li {
+        list-style-type: none;
+        margin: 0 auto;
+        padding: 0;
+        overflow: hidden;
+        background-color: #333333;
+        
+    }
+
+    .list li {
+        float: left;
+    }
+
+    ul {
+        text-align: center;
+        list-style-position: inside;
+        justify-content: center;
+    }
+
+    
+    ul li a {
+        display: block;
+        color: white;  
+        margin: 0 auto;
+        text-align: center;
+        padding: 14px 160px;
+        text-decoration: none;
+    }
+
+    ul li a:hover {
+        background-color: #111111;
+    }
+
+    /*The 5 sections above provide how the lists on the website function, ensuring they are all centered.*/
+
+
+    h2{
+        margin: 10px;
+        text-align: center;
+        color: #003d24;
+    }
+
+    h3 {
+        margin: 10px;
+        text-align: center;
+        color: #524caf;
+    }
+
+    /*The headings are give their own respective colours to differentiate them from each other.*/
+
+    footer {
+        background-color: #888;
+        width: 100%;
+        text-align: center;
+        color: white;
+        position: fixed;
+        bottom: 0; 
+    }
+
+    /*this moves the footer to the bottom.*/
+
+
+.sign-in{
+    text-align: center;
+}
+
+.newsletter{
+    text-align: center;
+    justify-content: center;   
+}
+
+script{
+    justify-content: center;
+}
+
+/*These 3 sections above are coded to ensure the website is consistent with its layout.*/
+
+img {
+  display: block;
+  margin: auto;
+}
+
+/*This section is done to ensure the images don't move outside of its desired area.*/
