@@ -35,7 +35,7 @@ document.getElementById('sign-up').addEventListener('submit', function(event) {
   }
 });
 
-document.getElementById('piece1').addEventListener('submit', function(event) {
+document.getElementById('newsletter').addEventListener('submit', function(event) {
   //This will define all the required fields
   var requiredFields = [
     document.getElementById('username')
