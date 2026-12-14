@@ -36,12 +36,16 @@
     <h2><b>Please input your email and password:</b></h2>
     <br>
 
-    <form action="index.html">
-        <label for="uname">Username:</label><br>
-        <input type="text" id="uname" name="uname" value=""><br><br>
-        <label for="password">Password:</label><br>
-        <input type="text" id="email" name="email" value=""><br><br><br>
-        <button type="button" onclick="location='index.html'">Submit</button>
+    <form id="sign-in">
+        <div id="section1">
+            <label for="username">Username:</label><br>
+            <input type="text" id="username" name="username"><br><br>
+        </div>
+        <div id ="section2">
+            <label for="pwd">Password:</label><br>
+            <input type="password" id="pwd" name="pwd"><br><br><br>
+        </div>
+            <button type="submit" onclick="location='index.html'">Submit</button>
     </form> 
     <!--The inputs above allow the user to input their name on the website, as well as their password.-->
     <!--When this form is filled out, the user will be sent back to the "index" page-->
@@ -51,14 +55,20 @@
     <h2><b>No account? Sign up down below:</b></h2>
     <br>
 
-    <form action="index.html">
-        <label for="uname">Username:</label><br>
-        <input type="text" id="uname" name="uname" value=""><br><br>
-        <label for="email">Email:</label><br>
-        <input type="email" id="email" name="email" value=""><br><br>
-        <label for="password">Password:</label><br>
-        <input type="text" id="email" name="email" value=""><br><br><br>
-        <button type="button" onclick="location='index.html'">Submit</button>
+    <form id="sign-up">
+        <div id="part1">
+            <label for="username">Username:</label><br>
+            <input type="text" id="username" name="username" value=""><br><br>
+        </div>
+        <div id="part2">
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" value=""><br><br>
+        </div>
+        <div id="part3">
+            <label for="pwd">Password:</label><br>
+            <input type="password" id="pwd" name="pwd" value=""><br><br><br>
+        </div>
+            <button type="submit" onclick="location='index.html'">Submit</button>
     </form> 
     <!--The inputs above allow the user to input their name on the website, as well as their email and password.-->
     <!--When this form is filled out, the user will be sent back, with a "new account"-->
